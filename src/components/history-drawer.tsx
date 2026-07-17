@@ -90,9 +90,9 @@ export function HistoryDrawer({
             animate={{ x: 0 }}
             exit={{ x: "100%" }}
             transition={{ type: "spring", stiffness: 380, damping: 38 }}
-            className="fixed inset-y-0 right-0 z-[61] flex w-[min(420px,100vw)] flex-col border-l border-white/[0.08] bg-[#0c0c10]/95 backdrop-blur-2xl"
+            className="fixed inset-y-0 right-0 z-[61] flex w-[min(420px,100vw)] flex-col border-l border-[color:rgba(var(--overlay),0.08)] bg-[#0c0c10]/95 backdrop-blur-2xl"
           >
-            <div className="flex items-center gap-2.5 border-b border-white/[0.06] px-5 py-4">
+            <div className="flex items-center gap-2.5 border-b border-[color:rgba(var(--overlay),0.06)] px-5 py-4">
               <History className="size-4 text-zinc-500" aria-hidden />
               <h2 className="text-sm font-medium text-zinc-200">History</h2>
               <span className="text-xs text-zinc-600">
@@ -126,8 +126,8 @@ export function HistoryDrawer({
               </div>
             </div>
 
-            <div className="border-b border-white/[0.06] px-5 py-3">
-              <div className="flex items-center gap-2 rounded-lg border border-white/[0.08] bg-white/[0.04] px-3 py-2 transition-colors focus-within:border-indigo-500/40">
+            <div className="border-b border-[color:rgba(var(--overlay),0.06)] px-5 py-3">
+              <div className="flex items-center gap-2 rounded-lg border border-[color:rgba(var(--overlay),0.08)] bg-[color:rgba(var(--overlay),0.04)] px-3 py-2 transition-colors focus-within:border-indigo-500/40">
                 <Search className="size-3.5 shrink-0 text-zinc-600" aria-hidden />
                 <input
                   ref={searchRef}
@@ -157,7 +157,7 @@ export function HistoryDrawer({
                       <button
                         type="button"
                         onClick={() => onOpenEntry(entry)}
-                        className="w-full cursor-pointer rounded-xl border border-transparent p-3 text-left transition-colors outline-none hover:border-white/[0.07] hover:bg-white/[0.04] focus-visible:ring-2 focus-visible:ring-ring/50"
+                        className="w-full cursor-pointer rounded-xl border border-transparent p-3 text-left transition-colors outline-none hover:border-[color:rgba(var(--overlay),0.07)] hover:bg-[color:rgba(var(--overlay),0.04)] focus-visible:ring-2 focus-visible:ring-ring/50"
                       >
                         <p className="truncate pr-8 text-[13px] font-medium text-zinc-200">
                           {entry.analysis.title || "Untitled document"}

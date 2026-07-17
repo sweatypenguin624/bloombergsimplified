@@ -80,8 +80,8 @@ const SENTIMENT_META: Record<
   Neutral: {
     icon: Minus,
     badge: "default",
-    iconTone: "bg-white/[0.06] text-zinc-300 ring-white/[0.1]",
-    track: "bg-white/[0.08]",
+    iconTone: "bg-[color:rgba(var(--overlay),0.06)] text-zinc-300 ring-[color:rgba(var(--overlay),0.1)]",
+    track: "bg-[color:rgba(var(--overlay),0.08)]",
     fill: "bg-gradient-to-r from-zinc-400 to-zinc-300",
   },
 };
@@ -315,7 +315,7 @@ function StatTileView({ tile }: { tile: ImportantNumber }) {
   const DeltaIcon = down ? ArrowDownRight : ArrowUpRight;
 
   return (
-    <div className="rounded-xl border border-white/[0.06] bg-white/[0.02] p-4">
+    <div className="rounded-xl border border-[color:rgba(var(--overlay),0.06)] bg-[color:rgba(var(--overlay),0.02)] p-4">
       <p className="text-xs text-zinc-500">{tile.label || " "}</p>
       <p className="mt-1.5 text-2xl font-semibold tracking-tight text-zinc-50">
         {tile.value}

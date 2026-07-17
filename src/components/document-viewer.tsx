@@ -55,7 +55,7 @@ function JargonSpan({
 function FigureChip({ figure }: { figure: KeyFigure }) {
   const Icon = figure.kind === "currency" ? CircleDollarSign : Percent;
   return (
-    <div className="flex shrink-0 items-center gap-2 rounded-lg border border-white/[0.07] bg-white/[0.03] px-3 py-1.5">
+    <div className="flex shrink-0 items-center gap-2 rounded-lg border border-[color:rgba(var(--overlay),0.07)] bg-[color:rgba(var(--overlay),0.03)] px-3 py-1.5">
       <Icon
         className={
           figure.kind === "currency"
@@ -106,7 +106,7 @@ export function DocumentViewer({
       transition={{ duration: 0.25, ease: "easeOut" }}
       className="glass flex h-full min-h-[420px] flex-col rounded-2xl"
     >
-      <div className="flex items-center justify-between gap-3 border-b border-white/[0.06] px-5 py-3">
+      <div className="flex items-center justify-between gap-3 border-b border-[color:rgba(var(--overlay),0.06)] px-5 py-3">
         <div className="flex min-w-0 items-center gap-2">
           <ScanText className="size-4 shrink-0 text-zinc-500" aria-hidden />
           <h2 className="truncate text-sm font-medium text-zinc-300">
@@ -121,7 +121,7 @@ export function DocumentViewer({
 
       {figures.length > 0 && (
         <div
-          className="flex gap-2 overflow-x-auto border-b border-white/[0.06] px-5 py-3 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+          className="flex gap-2 overflow-x-auto border-b border-[color:rgba(var(--overlay),0.06)] px-5 py-3 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
           aria-label="Key numbers detected in the document"
         >
           {figures.map((f, i) => (
@@ -157,7 +157,7 @@ export function DocumentViewer({
         ))}
       </div>
 
-      <div className="flex items-center gap-2 border-t border-white/[0.06] px-5 py-2.5 text-xs text-zinc-600">
+      <div className="flex items-center gap-2 border-t border-[color:rgba(var(--overlay),0.06)] px-5 py-2.5 text-xs text-zinc-600">
         <span
           className="size-2 rounded-[3px] bg-amber-400/30 ring-1 ring-amber-400/50"
           aria-hidden

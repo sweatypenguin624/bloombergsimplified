@@ -39,7 +39,7 @@ function MenuItem({
     <button
       type="button"
       onClick={onClick}
-      className="flex w-full cursor-pointer items-center gap-3 rounded-lg px-3 py-2.5 text-left transition-colors outline-none hover:bg-white/[0.06] focus-visible:ring-2 focus-visible:ring-ring/50"
+      className="flex w-full cursor-pointer items-center gap-3 rounded-lg px-3 py-2.5 text-left transition-colors outline-none hover:bg-[color:rgba(var(--overlay),0.06)] focus-visible:ring-2 focus-visible:ring-ring/50"
     >
       {done ? (
         <Check className="size-4 shrink-0 text-emerald-400" aria-hidden />
@@ -119,9 +119,9 @@ export function ShareMenu({ analysis }: { analysis: Analysis }) {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 6, scale: 0.97 }}
             transition={{ duration: 0.16, ease: "easeOut" }}
-            className="absolute right-0 z-50 mt-2 w-[320px] origin-top-right rounded-2xl border border-white/[0.1] bg-[#101014]/95 p-2 shadow-[0_24px_60px_-16px_rgba(0,0,0,0.9)] backdrop-blur-2xl"
+            className="absolute right-0 z-50 mt-2 w-[320px] origin-top-right rounded-2xl border border-[color:rgba(var(--overlay),0.1)] bg-[#101014]/95 p-2 shadow-[0_24px_60px_-16px_rgba(0,0,0,0.9)] backdrop-blur-2xl"
           >
-            <div className="overflow-hidden rounded-lg border border-white/[0.07]">
+            <div className="overflow-hidden rounded-lg border border-[color:rgba(var(--overlay),0.07)]">
               <canvas
                 ref={canvasRef}
                 className="block aspect-[1200/630] w-full"

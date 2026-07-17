@@ -77,7 +77,7 @@ export function OverviewStrip({
             {[0, 1, 2].map((i) => (
               <div
                 key={i}
-                className="h-1.5 flex-1 overflow-hidden rounded-full bg-white/[0.07]"
+                className="h-1.5 flex-1 overflow-hidden rounded-full bg-[color:rgba(var(--overlay),0.07)]"
               >
                 {i < meta.segments && (
                   <motion.div

@@ -9,8 +9,8 @@ const badgeVariants = cva(
   {
     variants: {
       variant: {
-        default: "border-white/[0.08] bg-white/[0.06] text-zinc-300",
-        outline: "border-white/[0.12] bg-transparent text-zinc-400",
+        default: "border-[color:rgba(var(--overlay),0.08)] bg-[color:rgba(var(--overlay),0.06)] text-zinc-300",
+        outline: "border-[color:rgba(var(--overlay),0.12)] bg-transparent text-zinc-400",
         indigo: "border-indigo-500/25 bg-indigo-500/10 text-indigo-300",
         emerald: "border-emerald-500/25 bg-emerald-500/10 text-emerald-300",
         rose: "border-rose-500/25 bg-rose-500/10 text-rose-300",

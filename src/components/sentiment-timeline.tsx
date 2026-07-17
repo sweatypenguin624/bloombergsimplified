@@ -62,7 +62,7 @@ export function SentimentTimeline({
           initial="hidden"
           animate="show"
           variants={{ hidden: {}, show: { transition: { staggerChildren: 0.08 } } }}
-          className="relative space-y-1 before:absolute before:top-3 before:bottom-3 before:left-[5px] before:w-px before:bg-white/[0.08]"
+          className="relative space-y-1 before:absolute before:top-3 before:bottom-3 before:left-[5px] before:w-px before:bg-[color:rgba(var(--overlay),0.08)]"
         >
           {paragraphs.map((p) => {
             const meta = SENTIMENT_META[p.sentiment];
@@ -77,7 +77,7 @@ export function SentimentTimeline({
                 <button
                   type="button"
                   onClick={() => onJump(p.index)}
-                  className="group flex w-full cursor-pointer items-start gap-3 rounded-lg p-1.5 text-left transition-colors hover:bg-white/[0.04] focus-visible:ring-2 focus-visible:ring-ring/50 outline-none"
+                  className="group flex w-full cursor-pointer items-start gap-3 rounded-lg p-1.5 text-left transition-colors hover:bg-[color:rgba(var(--overlay),0.04)] focus-visible:ring-2 focus-visible:ring-ring/50 outline-none"
                   aria-label={`Jump to paragraph ${p.index + 1} (${meta.label})`}
                 >
                   <span

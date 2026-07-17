@@ -1,8 +1,48 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 
+@custom-variant dark (&:is(.dark *));
+
 :root {
-  /* Dark-only design tokens */
+  /* Light theme */
+  --background: #fbfbfc;
+  --foreground: #0f0f13;
+  --card: #ffffff;
+  --card-foreground: #0f0f13;
+  --popover: #ffffff;
+  --popover-foreground: #0f0f13;
+  --primary: #6366f1;
+  --primary-foreground: #ffffff;
+  --secondary: rgba(0, 0, 0, 0.04);
+  --secondary-foreground: #27272a;
+  --muted: rgba(0, 0, 0, 0.035);
+  --muted-foreground: #6b6b76;
+  --accent: rgba(0, 0, 0, 0.045);
+  --accent-foreground: #0f0f13;
+  --destructive: #e11d48;
+  --destructive-foreground: #ffffff;
+  --border: rgba(0, 0, 0, 0.08);
+  --input: rgba(0, 0, 0, 0.1);
+  --ring: #6366f1;
+  --radius: 0.75rem;
+
+  /* Overlay channel triplet: black-on-light, flipped to white-on-dark below */
+  --overlay: 0, 0, 0;
+  --bar-bg: 250, 250, 251;
+
+  /* Ink scale: rank-ordered by prominence, not by literal zinc shade */
+  --tx-50: #18181b;
+  --tx-100: #27272a;
+  --tx-200: #3f3f46;
+  --tx-300: #52525b;
+  --tx-400: #71717a;
+  --tx-500: #71717a;
+  --tx-600: #a1a1aa;
+  --tx-700: #d4d4d8;
+}
+
+.dark {
+  /* Dark theme (original design) */
   --background: #08080a;
   --foreground: #fafafa;
   --card: #0e0e12;
@@ -22,7 +62,18 @@
   --border: rgba(255, 255, 255, 0.08);
   --input: rgba(255, 255, 255, 0.1);
   --ring: #6366f1;
-  --radius: 0.75rem;
+
+  --overlay: 255, 255, 255;
+  --bar-bg: 8, 8, 10;
+
+  --tx-50: #fafafa;
+  --tx-100: #f4f4f5;
+  --tx-200: #e4e4e7;
+  --tx-300: #d4d4d8;
+  --tx-400: #a1a1aa;
+  --tx-500: #71717a;
+  --tx-600: #52525b;
+  --tx-700: #3f3f46;
 }
 
 @theme inline {
@@ -123,6 +174,9 @@
 }
 
 html {
+  color-scheme: light;
+}
+html.dark {
   color-scheme: dark;
 }
 
@@ -131,6 +185,7 @@ body {
   color: var(--foreground);
   font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
   text-rendering: optimizeLegibility;
+  transition: background-color 0.25s ease, color 0.25s ease;
 }
 
 ::selection {
@@ -140,7 +195,7 @@ body {
 /* Slim, recessive scrollbars */
 * {
   scrollbar-width: thin;
-  scrollbar-color: rgba(255, 255, 255, 0.14) transparent;
+  scrollbar-color: rgba(var(--overlay), 0.18) transparent;
 }
 *::-webkit-scrollbar {
   width: 6px;
@@ -150,23 +205,23 @@ body {
   background: transparent;
 }
 *::-webkit-scrollbar-thumb {
-  background: rgba(255, 255, 255, 0.14);
+  background: rgba(var(--overlay), 0.18);
   border-radius: 9999px;
 }
 *::-webkit-scrollbar-thumb:hover {
-  background: rgba(255, 255, 255, 0.24);
+  background: rgba(var(--overlay), 0.28);
 }
 
 @layer utilities {
   /* Frosted glass surface used by panels, navbar and cards */
   .glass {
-    background: rgba(255, 255, 255, 0.03);
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    background: rgba(var(--overlay), 0.03);
+    border: 1px solid rgba(var(--overlay), 0.08);
     backdrop-filter: blur(20px);
     -webkit-backdrop-filter: blur(20px);
   }
   .glass-bar {
-    background: rgba(8, 8, 10, 0.72);
+    background: rgba(var(--bar-bg), 0.72);
     backdrop-filter: blur(20px);
     -webkit-backdrop-filter: blur(20px);
   }
@@ -179,9 +234,9 @@ body {
   .shimmer-surface {
     background: linear-gradient(
       100deg,
-      rgba(255, 255, 255, 0.04) 40%,
-      rgba(255, 255, 255, 0.09) 50%,
-      rgba(255, 255, 255, 0.04) 60%
+      rgba(var(--overlay), 0.04) 40%,
+      rgba(var(--overlay), 0.09) 50%,
+      rgba(var(--overlay), 0.04) 60%
     );
     background-size: 200% 100%;
     animation: shimmer 1.8s linear infinite;

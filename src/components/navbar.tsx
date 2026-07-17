@@ -13,7 +13,7 @@ function GithubIcon(props: React.SVGProps<SVGSVGElement>) {
 
 export function Navbar({ onOpenHistory }: { onOpenHistory: () => void }) {
   return (
-    <header className="glass-bar sticky top-0 z-50 border-b border-white/[0.06]">
+    <header className="glass-bar sticky top-0 z-50 border-b border-[color:rgba(var(--overlay),0.06)]">
       <div className="mx-auto flex h-14 max-w-[1440px] items-center justify-between px-4 sm:px-6">
         <div className="flex items-center gap-3">
           <div className="flex size-8 items-center justify-center rounded-lg bg-gradient-to-br from-indigo-500 to-violet-600 shadow-[0_0_20px_-4px_rgba(99,102,241,0.7)]">
@@ -36,7 +36,7 @@ export function Navbar({ onOpenHistory }: { onOpenHistory: () => void }) {
           </Button>
           <Button variant="ghost" size="sm" asChild>
             <a
-              href="https://github.com"
+              href="https://github.com/sweatypenguin624/bloombergsimplified"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -44,8 +44,8 @@ export function Navbar({ onOpenHistory }: { onOpenHistory: () => void }) {
               <span className="hidden sm:inline">GitHub</span>
             </a>
           </Button>
-          <div className="h-4 w-px bg-white/[0.08]" aria-hidden />
-          <div className="flex h-8 items-center gap-2 rounded-lg border border-white/[0.08] bg-white/[0.04] px-3 text-[13px] text-zinc-400">
+          <div className="h-4 w-px bg-[color:rgba(var(--overlay),0.08)]" aria-hidden />
+          <div className="flex h-8 items-center gap-2 rounded-lg border border-[color:rgba(var(--overlay),0.08)] bg-[color:rgba(var(--overlay),0.04)] px-3 text-[13px] text-zinc-400">
             <Moon className="size-3.5 text-indigo-300" />
             <span className="hidden sm:inline">Dark</span>
           </div>

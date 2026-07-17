@@ -12,11 +12,11 @@ const buttonVariants = cva(
         default:
           "bg-gradient-to-b from-indigo-500 to-indigo-600 text-white shadow-[0_1px_0_0_rgba(255,255,255,0.2)_inset,0_8px_24px_-8px_rgba(99,102,241,0.6)] hover:from-indigo-400 hover:to-indigo-600 hover:shadow-[0_1px_0_0_rgba(255,255,255,0.25)_inset,0_10px_28px_-8px_rgba(99,102,241,0.75)] active:scale-[0.98]",
         secondary:
-          "border border-white/[0.08] bg-white/[0.05] text-zinc-200 hover:border-white/[0.14] hover:bg-white/[0.09] active:scale-[0.98]",
+          "border border-[color:rgba(var(--overlay),0.08)] bg-[color:rgba(var(--overlay),0.05)] text-zinc-200 hover:border-[color:rgba(var(--overlay),0.14)] hover:bg-[color:rgba(var(--overlay),0.09)] active:scale-[0.98]",
         ghost:
-          "text-zinc-400 hover:bg-white/[0.06] hover:text-zinc-100 active:scale-[0.98]",
+          "text-zinc-400 hover:bg-[color:rgba(var(--overlay),0.06)] hover:text-zinc-100 active:scale-[0.98]",
         outline:
-          "border border-white/[0.1] bg-transparent text-zinc-300 hover:border-white/[0.18] hover:bg-white/[0.04] hover:text-zinc-100 active:scale-[0.98]",
+          "border border-[color:rgba(var(--overlay),0.1)] bg-transparent text-zinc-300 hover:border-[color:rgba(var(--overlay),0.18)] hover:bg-[color:rgba(var(--overlay),0.04)] hover:text-zinc-100 active:scale-[0.98]",
         destructive:
           "bg-rose-500/10 text-rose-300 ring-1 ring-rose-500/25 ring-inset hover:bg-rose-500/20 active:scale-[0.98]",
       },

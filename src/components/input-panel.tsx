@@ -43,7 +43,7 @@ export function InputPanel({
       aria-label="Source document"
       className="glass flex h-full min-h-[420px] flex-col rounded-2xl transition-shadow duration-300 focus-within:border-indigo-500/40 focus-within:shadow-[0_0_0_1px_rgba(99,102,241,0.25),0_0_48px_-16px_rgba(99,102,241,0.35)]"
     >
-      <div className="flex items-center justify-between border-b border-white/[0.06] px-5 py-3.5">
+      <div className="flex items-center justify-between border-b border-[color:rgba(var(--overlay),0.06)] px-5 py-3.5">
         <div className="flex items-center gap-2">
           <FileText className="size-4 text-zinc-500" aria-hidden />
           <h2 className="text-sm font-medium text-zinc-300">
@@ -64,7 +64,7 @@ export function InputPanel({
         className="min-h-0 flex-1 resize-none px-5 py-4"
       />
 
-      <div className="flex flex-wrap items-center gap-2 border-t border-white/[0.06] px-4 py-3">
+      <div className="flex flex-wrap items-center gap-2 border-t border-[color:rgba(var(--overlay),0.06)] px-4 py-3">
         <Button
           variant="ghost"
           size="sm"

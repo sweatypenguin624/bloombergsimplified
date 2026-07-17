@@ -21,7 +21,7 @@ const STAGE_META: Record<Stage, { label: string; dot: string }> = {
 
 function Kbd({ children }: { children: React.ReactNode }) {
   return (
-    <kbd className="rounded-[5px] border border-white/[0.1] bg-white/[0.05] px-1.5 py-px font-sans text-[10px] text-zinc-400">
+    <kbd className="rounded-[5px] border border-[color:rgba(var(--overlay),0.1)] bg-[color:rgba(var(--overlay),0.05)] px-1.5 py-px font-sans text-[10px] text-zinc-400">
       {children}
     </kbd>
   );
@@ -40,7 +40,7 @@ export function StatusBar({
   }, []);
 
   return (
-    <footer className="glass-bar sticky bottom-0 z-50 border-t border-white/[0.06]">
+    <footer className="glass-bar sticky bottom-0 z-50 border-t border-[color:rgba(var(--overlay),0.06)]">
       <div className="mx-auto flex h-9 max-w-[1440px] items-center justify-between px-4 text-xs text-zinc-500 sm:px-6">
         <div className="flex items-center gap-2">
           <span className={cn("size-1.5 rounded-full", meta.dot)} aria-hidden />

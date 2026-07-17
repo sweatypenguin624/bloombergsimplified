@@ -22,7 +22,7 @@ function TooltipContent({
         sideOffset={sideOffset}
         collisionPadding={12}
         className={cn(
-          "z-[70] max-w-[300px] rounded-xl border border-white/[0.1] bg-[#131318]/95 px-3.5 py-3 text-[13px] leading-relaxed text-zinc-300 shadow-[0_16px_40px_-12px_rgba(0,0,0,0.8)] backdrop-blur-xl",
+          "z-[70] max-w-[300px] rounded-xl border border-[color:rgba(var(--overlay),0.1)] bg-[#131318]/95 px-3.5 py-3 text-[13px] leading-relaxed text-zinc-300 shadow-[0_16px_40px_-12px_rgba(0,0,0,0.8)] backdrop-blur-xl",
           "data-[state=delayed-open]:animate-fade-up",
           className
         )}

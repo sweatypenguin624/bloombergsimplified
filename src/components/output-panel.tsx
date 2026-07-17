@@ -106,7 +106,7 @@ function LoadingState() {
           />
         </div>
         {/* Crawls toward ~92% while the request is in flight; unmounts on completion */}
-        <div className="h-1.5 w-full overflow-hidden rounded-full bg-white/[0.06]">
+        <div className="h-1.5 w-full overflow-hidden rounded-full bg-[color:rgba(var(--overlay),0.06)]">
           <div className="animate-progress-crawl h-full rounded-full bg-gradient-to-r from-indigo-500 via-violet-500 to-fuchsia-500" />
         </div>
       </Card>
